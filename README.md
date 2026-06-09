@@ -9,7 +9,7 @@ The simulation tracks passenger flow, boarding and alighting behavior, average w
 
 ## Features
 
-- Simulates AM and PM shift bus routes for Davao City
+- Simulates only PM shift bus routes for Davao City
 - Visual display of buses, stops, and passenger events
 - Route-specific passenger arrival and alighting patterns
 - In-game statistics and event logging
