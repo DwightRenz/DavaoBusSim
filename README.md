@@ -1,4 +1,4 @@
-# Davao Bus Simulator
+# Davao DC Bus Simulator
 
 A simple bus route simulation for Davao City, implemented in Python using Pygame.
 
